@@ -1,1 +1,1 @@
-<div>头痛</div>
+<div style="color:'red'">头痛</div>
